@@ -1,0 +1,3 @@
+# Quartic Lean modules for the (16,12) argument
+
+Fifteen modules (QuarticColumns, Face, FaceEndpoint, FaceNormal, MarkedFace, NormalizedWindow, Omitted, PhysicalTrace, QuadraticProfile, SeedFace, SignedFaces, TraceContinuation, TraceGrowth, TraceQuotient, Window), plus QuarticWords and QuarticFormalLift. They check auxiliary lemmas with explicit hypotheses. They do not construct the (16,12) pair. `*.log` are the original compiler logs, `RECOMPILE-2026-12-06.txt` the result of recompiling each module (exit code, errors, sorry count, printed axioms) with Lean 4.35.0-rc3 and Mathlib. The modules import Mathlib and each other; build them in a Lake project pinned like `../lakefile.toml`.

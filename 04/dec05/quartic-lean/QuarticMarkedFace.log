@@ -1,0 +1,35 @@
+QuarticMarkedFace.lean:9:0: warning: automatically included section variable(s) unused in theorem `QuarticMarkedFace.grade`:
+  [Field K]
+  [CharZero K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Field K] [CharZero K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+QuarticMarkedFace.lean:12:0: warning: automatically included section variable(s) unused in theorem `QuarticMarkedFace.missing_coeff`:
+  [CharZero K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+QuarticMarkedFace.lean:21:41: warning: This simp argument is unused:
+  ne.symm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [faceAtom, e, coeff_monomial, ne]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuarticMarkedFace.lean:37:25: warning: This simp argument is unused:
+  hn
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [coeff_monomial, Ne.symm hn]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuarticMarkedFace.lean:77:42: warning: This simp argument is unused:
+  j.symm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [faceAtom, h, coeff_monomial, j]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'QuarticMarkedFace.marked' depends on axioms: [propext, Classical.choice, Quot.sound]

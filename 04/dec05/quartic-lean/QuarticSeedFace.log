@@ -1,0 +1,14 @@
+QuarticSeedFace.lean:15:0: warning: automatically included section variable(s) unused in theorem `QuarticSeedFace.child_wt`:
+  [CharZero K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+QuarticSeedFace.lean:102:0: warning: automatically included section variable(s) unused in theorem `QuarticSeedFace.lower_face`:
+  [CharZero K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'QuarticSeedFace.word_props' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticSeedFace.background_pair' depends on axioms: [propext, Classical.choice, Quot.sound]

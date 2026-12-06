@@ -1,0 +1,28 @@
+QuarticSignedFaces.lean:9:0: warning: automatically included section variable(s) unused in theorem `QuarticSignedFaces.single_signs`:
+  [CharZero K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+QuarticSignedFaces.lean:36:38: warning: This simp argument is unused:
+  map_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [profile, map_mul, map_sub, C_ofNat]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuarticSignedFaces.lean:36:46: warning: This simp argument is unused:
+  map_sub
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [profile, map_mul, map_add, C_ofNat]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuarticSignedFaces.lean:37:42: warning: This simp argument is unused:
+  map_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [quotientFace, map_mul, map_sub, C_ofNat]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'QuarticSignedFaces.aligned' depends on axioms: [propext, Classical.choice, Quot.sound]

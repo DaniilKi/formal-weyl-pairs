@@ -1,0 +1,3 @@
+'QuarticTraceQuotient.cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticTraceQuotient.trace_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticTraceQuotient.clean_negative' depends on axioms: [propext, Classical.choice, Quot.sound]

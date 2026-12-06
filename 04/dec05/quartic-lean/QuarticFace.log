@@ -1,0 +1,31 @@
+QuarticFace.lean:18:0: warning: automatically included section variable(s) unused in theorem `QuarticFace.factor_response`:
+  [CharZero K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+QuarticFace.lean:21:43: warning: This simp argument is unused:
+  derivative_sub
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [derivative_mul, derivative_add, derivative_pow, derivative_C, derivative_X, derivative_one,
+    derivative_ofNat, map_sub, map_ofNat]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuarticFace.lean:23:32: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuarticFace.lean:42:39: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuarticFace.lean:64:0: warning: automatically included section variable(s) unused in theorem `QuarticFace.degree_bound`:
+  [CharZero K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+QuarticFace.lean:67:17: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'QuarticFace.face_equation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticFace.minus_one' depends on axioms: [propext, Classical.choice, Quot.sound]

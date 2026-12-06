@@ -1,0 +1,6 @@
+exit=0
+'QuarticFormalLift.traceFactor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticFormalLift.extendResponse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticFormalLift.finiteChange' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticFormalLift.rowsAtLimit' depends on axioms: [propext, Classical.choice, Quot.sound]
+

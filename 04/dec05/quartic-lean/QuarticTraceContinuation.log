@@ -1,0 +1,2 @@
+'QuarticTraceContinuation.from_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticTraceContinuation.at_index' depends on axioms: [propext, Classical.choice, Quot.sound]

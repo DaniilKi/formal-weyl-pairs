@@ -1,0 +1,3 @@
+'QuarticTraceGrowth.linear_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticTraceGrowth.inverse_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticTraceSymbols.both_coefficients' depends on axioms: [propext, Classical.choice, Quot.sound]

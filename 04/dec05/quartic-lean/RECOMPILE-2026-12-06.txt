@@ -1,0 +1,18 @@
+
+QuarticColumns exit=0 errors=0 sorry=0 axioms: 
+QuarticFace exit=0 errors=0 sorry=0 axioms: depends on axioms: [propext, Classical.choice, Quot.sound]
+QuarticFaceEndpoint exit=0 errors=0 sorry=0 axioms: depends on axioms: [propext, Classical.choice, Quot.sound]
+QuarticFaceNormal exit=0 errors=0 sorry=0 axioms: depends on axioms: [propext, Classical.choice, Quot.sound]
+QuarticMarkedFace exit=0 errors=0 sorry=0 axioms: depends on axioms: [propext, Classical.choice, Quot.sound]
+QuarticNormalizedWindow exit=0 errors=0 sorry=0 axioms: depends on axioms: [propext, Classical.choice, Quot.sound]
+QuarticOmitted exit=0 errors=0 sorry=0 axioms: depends on axioms: [propext, Classical.choice, Quot.sound]
+QuarticPhysicalTrace exit=0 errors=0 sorry=0 axioms: depends on axioms: [propext, Classical.choice, Quot.sound] | depends on axioms: [propext, Quot.sound]
+QuarticQuadraticProfile exit=0 errors=0 sorry=0 axioms: depends on axioms: [propext, Classical.choice, Quot.sound]
+QuarticSeedFace exit=0 errors=0 sorry=0 axioms: depends on axioms: [propext, Classical.choice, Quot.sound]
+QuarticSignedFaces exit=0 errors=0 sorry=0 axioms: depends on axioms: [propext, Classical.choice, Quot.sound]
+QuarticTraceContinuation exit=0 errors=0 sorry=0 axioms: depends on axioms: [propext, Classical.choice, Quot.sound]
+QuarticTraceGrowth exit=0 errors=0 sorry=0 axioms: depends on axioms: [propext, Classical.choice, Quot.sound]
+QuarticTraceQuotient exit=0 errors=0 sorry=0 axioms: depends on axioms: [propext, Classical.choice, Quot.sound]
+QuarticWindow exit=0 errors=0 sorry=0 axioms: depends on axioms: [propext, Classical.choice, Quot.sound]
+QuarticWords exit=0 errors=0 sorry=0 axioms: depends on axioms: [propext, Quot.sound]
+DONE
