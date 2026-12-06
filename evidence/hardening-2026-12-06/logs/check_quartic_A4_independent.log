@@ -1,0 +1,6 @@
+disc factorization {2: 30, 3: 6, 7: 2}
+pattern 1+3 mod 11 => no 2+2 factorisation over Q; with no rational root: irreducible over Q
+resolvent cubic y**3 - 344064*y**2 + 22548578304*y + 1262239348686848
+resolvent cubic irreducible; Galois group A4 (square disc, irreducible quartic, irreducible resolvent)
+splitting prime not 1 mod 7: 167 p mod 7 = 6
+PASS

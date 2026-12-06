@@ -1,0 +1,5 @@
+leanrun: compiling evidence/hardening-2026-12-06/lean/Arith16.lean
+'residue_contradiction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'seven_not_dvd_factorial' depends on axioms: [propext]
+'jet_counts' depends on axioms: [propext]
+leanrun: exit 0

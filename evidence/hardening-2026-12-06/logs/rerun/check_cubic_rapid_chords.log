@@ -1,0 +1,6 @@
+Four central squared shifts, one off-centre shift, Galois A4,
+two noncritical gcds, and all seven root-subgroup matching checks passed.
+
+real	0m3.818s
+user	0m0.015s
+sys	0m0.000s

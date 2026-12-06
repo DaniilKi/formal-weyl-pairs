@@ -1,0 +1,17 @@
+seed Consecutive lambda -351/56
+ repaired pair: [P,Q] = lambda through distance 30; p15 leading coeff 5504/8298241875  q15 lead 2752/2766080625
+  Consecutive fixed a cap 21 depth 4 ranks 119 165 columns 46
+  Consecutive fixed b cap 21 depth 5 ranks 167 215 columns 48
+  Consecutive fixed c cap 24 depth 5 ranks 193 249 columns 56
+seed Gapped lambda -6831/56
+ repaired pair: [P,Q] = lambda through distance 30; p15 leading coeff -1010316992/16994132439375  q15 lead -505158496/5664710813125
+  Gapped fixed a cap 21 depth 3 ranks 76 122 columns 46
+  Gapped fixed b cap 21 depth 4 ranks 123 171 columns 48
+  Gapped fixed c cap 24 depth 5 ranks 196 252 columns 56
+PASS
+
+real	8m8.339s
+user	0m0.015s
+sys	0m0.015s
+
+[exited with code 0]

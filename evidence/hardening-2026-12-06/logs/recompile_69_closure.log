@@ -1,0 +1,36 @@
+start Sun Dec  6 11:22:13 EST 2026
+FormalOperatorRows rc=0 secs=34 sorry=0 errors=0
+MonomialRows rc=0 secs=26 sorry=0 errors=0
+OperatorLimit rc=0 secs=26 sorry=0 errors=0
+CubicRepair rc=0 secs=86 sorry=0 errors=0
+CubicPolyCheck rc=0 secs=95 sorry=0 errors=0
+CubicFormalSeed rc=0 secs=40 sorry=0 errors=0
+CubicNormal rc=0 secs=82 sorry=0 errors=0
+CubicSeedBridge rc=0 secs=125 sorry=0 errors=0
+CubicBasis rc=1 secs=101 sorry=0 errors=1
+FAIL at CubicBasis
+start/resume Sun Dec  6 11:35:02 EST 2026
+CubicBasis rc=1 secs=154 sorry=0 errors=1
+FAIL at CubicBasis
+start/resume Sun Dec  6 11:40:28 EST 2026
+CubicBasis rc=0 secs=239 sorry=0 errors=0
+CubicSeedCoordinates rc=0 secs=184 sorry=0 errors=0
+CubicFalling transient read failure, retry 1
+CubicFalling rc=0 secs=263 sorry=0 errors=0
+CubicEarly rc=0 secs=159 sorry=0 errors=0
+CubicNewton transient read failure, retry 1
+CubicNewton transient read failure, retry 2
+CubicNewton rc=0 secs=427 sorry=0 errors=0
+CubicCoordinates rc=0 secs=76 sorry=0 errors=0
+CubicAssembly rc=0 secs=77 sorry=0 errors=0
+CubicMatrix rc=0 secs=114 sorry=0 errors=0
+CubicRowsEven transient read failure, retry 1
+CubicRowsEven rc=0 secs=311 sorry=0 errors=0
+CubicRepairStep transient read failure, retry 1
+CubicRepairStep rc=0 secs=231 sorry=0 errors=0
+CubicRealization rc=0 secs=127 sorry=0 errors=0
+RepairConsecutiveData rc=0 secs=80 sorry=0 errors=0
+RepairConsecutiveBlock0 transient read failure, retry 1
+RepairConsecutiveBlock0 transient read failure, retry 2
+RepairConsecutiveBlock0 transient read failure, retry 3
+RepairConsecutiveBlock0 rc=0 secs=755 sorry=0 errors=0

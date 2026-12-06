@@ -1,0 +1,7 @@
+leanrun: compiling evidence/hardening-2026-12-06/lean/PoleTypes.lean
+'PoleTypes.classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoleTypes.closed_count' depends on axioms: [propext]
+'PoleTypes.roots6_nine' depends on axioms: [propext]
+'PoleTypes.t9' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoleTypes.nu_values' does not depend on any axioms
+leanrun: exit 0

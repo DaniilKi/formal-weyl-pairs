@@ -1,0 +1,14 @@
+semigroup modules 17 adjoint-symmetric 9
+holes () P exponents [0, 1, 2, 3, 4, 5] normalized leading pole coefficients (0, 0, 0)
+holes (1,) P exponents [-1, 1, 2, 3, 4, 6] normalized leading pole coefficients (-6, -36, -144)
+holes (1, 3) P exponents [-2, 0, 2, 3, 5, 7] normalized leading pole coefficients (-18, -36, 0)
+holes (2, 3) P exponents [-2, -1, 2, 3, 6, 7] normalized leading pole coefficients (-24, 36, 504)
+holes (1, 2, 5) P exponents [-3, 0, 1, 4, 5, 8] normalized leading pole coefficients (-30, 0, 0)
+holes (1, 3, 5) P exponents [-3, -1, 1, 4, 6, 8] normalized leading pole coefficients (-36, 144, 576)
+holes (1, 2, 3, 7) P exponents [-4, 0, 1, 4, 5, 9] normalized leading pole coefficients (-42, 0, 0)
+holes (1, 3, 5, 7) P exponents [-4, -2, 0, 5, 7, 9] normalized leading pole coefficients (-60, 720, 0)
+holes (1, 2, 3, 5, 7, 11) P exponents [-6, -2, 2, 3, 7, 11] normalized leading pole coefficients (-84, 756, 5544)
+
+real	0m0.528s
+user	0m0.000s
+sys	0m0.000s

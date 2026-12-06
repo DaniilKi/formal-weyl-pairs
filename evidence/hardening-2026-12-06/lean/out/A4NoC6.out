@@ -1,0 +1,18 @@
+leanrun: compiling evidence/hardening-2026-12-06/lean/A4NoC6.lean
+evidence/hardening-2026-12-06/lean/A4NoC6.lean:34:28: warning: This simp argument is unused:
+  mul_comm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [map_mul, map_inv, mul_left_comm, mul_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+evidence/hardening-2026-12-06/lean/A4NoC6.lean:34:38: warning: This simp argument is unused:
+  mul_left_comm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [map_mul, map_inv, mul_comm, mul_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'A4NoC6.cube_is_commutator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A4NoC6.no_surjection_to_C6' depends on axioms: [propext, Classical.choice, Quot.sound]
+leanrun: exit 0

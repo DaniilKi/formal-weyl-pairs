@@ -1,0 +1,3 @@
+dimension 7 a = 1 chi simple root at a: True
+trace formula value 2  X at the point 2
+PASS

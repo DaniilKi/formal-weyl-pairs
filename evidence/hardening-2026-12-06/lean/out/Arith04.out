@@ -1,0 +1,16 @@
+leanrun: compiling evidence/hardening-2026-12-06/lean/Arith04.lean
+'Arith04.newton_expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arith04.eval_pos_of_forward_differences' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arith04.eval_eq_zero_of_forward_differences' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arith04.det_degree_bounds' depends on axioms: [propext]
+'Arith04.residue_degree_contradiction' depends on axioms: [propext, Quot.sound]
+'Arith04.total_degrees_not_dvd' depends on axioms: [propext, Quot.sound]
+'Arith04.gcd_total_degrees' depends on axioms: [propext, Quot.sound]
+'Arith04.general_degrees_not_dvd' depends on axioms: [propext, Quot.sound]
+'Arith04.general_gcd' depends on axioms: [propext, Quot.sound]
+'Arith04.mult_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arith04.bound_class' depends on axioms: [propext, Quot.sound]
+'Arith04.chain69_D' depends on axioms: [propext, Quot.sound]
+'Arith04.chain69_degrees' depends on axioms: [propext]
+'Arith04.fifth_root_contradiction' depends on axioms: [propext, Classical.choice, Quot.sound]
+leanrun: exit 0

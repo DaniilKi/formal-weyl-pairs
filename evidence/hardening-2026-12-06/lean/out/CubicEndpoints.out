@@ -1,0 +1,13 @@
+leanrun: compiling evidence/hardening-2026-12-06/lean/CubicEndpoints_final_audit_file.lean
+CubicEndpoints.lift : (s : CubicSeedBridge.Shape) → CubicRealization.Lift s
+CubicEndpoints.regular_pair : ∀ (s : CubicSeedBridge.Shape),
+  ∃ A B,
+    A 6 = (PowerSeries.monomial 2) 1 ∧
+      B 9 = (PowerSeries.monomial 3) (CubicSeedBridge.scalar s)⁻¹ ∧
+        ∀ (f : PowerSeries ℚ),
+          FormalOperatorRows.act A (FormalOperatorRows.act B f) -
+              FormalOperatorRows.act B (FormalOperatorRows.act A f) =
+            f
+'CubicEndpoints.regular_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+leanrun: exit 0
+rc=0

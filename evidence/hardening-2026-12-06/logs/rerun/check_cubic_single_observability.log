@@ -1,0 +1,10 @@
+Consecutive fixed a cap 21 depth 4 ranks 119 165 full column increment 46
+Consecutive fixed b cap 21 depth 5 ranks 167 215 full column increment 48
+Consecutive fixed c cap 24 depth 5 ranks 193 249 full column increment 56
+Gapped fixed a cap 21 depth 3 ranks 76 122 full column increment 46
+Gapped fixed b cap 21 depth 4 ranks 123 171 full column increment 48
+Gapped fixed c cap 24 depth 5 ranks 196 252 full column increment 56
+
+real	0m8.988s
+user	0m0.030s
+sys	0m0.000s
