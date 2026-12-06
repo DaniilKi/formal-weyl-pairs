@@ -1,0 +1,4 @@
+rows 17 columns 9 selected [('p', 'q', 12), ('p', 'v', 7), ('p', 'q', 10), ('p', 'v', 5), ('p', 'q', 8), ('p', 'v', 3), ('p', 'q', 6), ('p', 'v', 1), ('p', 'q', 4)]
+weights [3, 3, 5, 5, 7, 7, 9, 9, 11] principal minor 243/17179869184
+Consecutive cutoff 32 certified t-radius 5173/10000 L <= 1999891/2000000 4DE <= 1/100000000000000 C <= 10349994
+Gapped cutoff 32 certified t-radius 1033/2000 L <= 9992623/10000000 4DE <= 1/100000000000000 C <= 10363447

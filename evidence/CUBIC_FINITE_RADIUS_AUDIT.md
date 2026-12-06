@@ -1,0 +1,44 @@
+# Independent audit of the finite Taylor radius
+
+**5 December 2026. Verdict.** The exterior-annulus exclusion and finite-radius deduction hold for each recorded raw cubic pair. For each seed the minimum radius among the coefficients of \(P\) equals the minimum for \(Q\), and that common value is finite. No growth-order hypothesis is needed. The essential-infinity argument uses nonlinear equations on the limiting polynomials. Their linearization has rank seven on nine slots. Theorem reviewed · Meromorphic infinity input
+
+## Plateau selection
+
+Work on the full exterior annulus. For a finite family of holomorphic slots of positive weights \(w_i\), the weighted upper envelope \(F(x)\) of the log maximum moduli on \(|t|=e^x\), including zero, is finite and convex by three circles. For an essential slot, Cauchy's bound on each nonzero Laurent coefficient \(a_k\) gives \(F(x)\ge(kx+\log|a_k|)/w_i\). Such \(k\) are unbounded above, so \(F(x)/x\to\infty\) along **all** radii. Convexity gives eventual strict increase. Its inverse \(g\) is concave and unbounded, with positive right derivative decreasing to zero. [Hadamard’s annulus estimate, Theorem 3.15](https://www.math.cmu.edu/~iantice/notes/complex_notes.pdf#page=42)
+
+There exist arbitrarily large \(H\) with \(g'_+(H)\ge H^{-2}\), since an eventual integrable upper bound would bound \(g\). On \([H/2,H]\) the logarithm of its one-sided slopes has variation at most \(\log(CH^2)\) for a fixed \(C\). Partition into \(\lfloor H^{2/3}/4\rfloor\) intervals of length \(2H^{1/3}\) and discard the remainder. For each interval \([a,b]\) charge the variation from \(g'_+(a)\) to \(g'_-(b)\). This includes every interior downward jump and charges no endpoint jump twice. One interval has variation \(\epsilon=O(H^{-2/3}\log H)\). At its midpoint \(y\), put \(x=g(y)\), \(\sigma=1/g'_+(y)\). Every secant from the midpoint to this interval lies between \(e^{-\epsilon}/\sigma\) and \(e^\epsilon/\sigma\). For \(|s|\le K\), the height increment corresponding to \(x+s/\sigma\) therefore differs from \(s\) by at most \(K(e^\epsilon-1)\), once \(K e^\epsilon<H^{1/3}\). This proves the required compact-uniform estimate even if \(g\) has a corner at the midpoint. Also \(\sigma\to\infty\) and \(\sigma\le H^2\ll M=e^y\).
+
+## Montel limit
+
+Choose a maximizing angular point for one slot, pass to a subsequence fixing its index, and use \(t=t_\nu e^{u/\sigma}\). Every fixed \(u\)-disk maps inside the annulus eventually. The envelope estimate bounds every normalized \(M^{-w_i}a_i(t)\) uniformly on each disk. Joint local uniform convergence follows by a finite-family diagonal extraction on increasing disks. Cauchy's formula gives all fixed derivative limits. The limit satisfies \(|f_i(u)|\le e^{w_i\Re u}\) for every complex \(u\), so \(e^{-w_i u}f_i(u)\) is constant by Liouville. At the maximizing index the constant has modulus one, even when other components vanish or their maxima occur at different angles. [Montel’s theorem, Theorem 6.20](https://pages.uoregon.edu/jamu/Math5351-lecture-notes.pdf#page=75)
+
+An infinite-order control is \(a_2(t)=\exp(2e^t)\), \(a_4(t)=\exp(4e^{-t})\), of weights two and four. On \(|t|=r\) the maxima occur at opposite points. Here \(F(\log r)=e^r\), \(\sigma=r e^r\). At \(t_\nu=r\), expansion of \(e^{r\exp(u/\sigma)}=e^r+u+o(1)\) is uniform on compact disks. The normalized limits are \(e^{2u}\) and zero. Choosing \(-r\) instead interchanges the surviving slot. This tests both the dominant-angle issue and the freedom to have zero limit components.
+
+## Exterior factors and the surviving bracket
+
+Use the actual orders \(m=6,9,4\) with exterior shifts \(s_m=-4,-6,-2\). Lower centered slots of degree \(j\) have weight \(m-j\). Normalize the stripped Euler symbols by \(E=My\) and division by \(M^m\). A drop of \(h\) degrees in centered conversion involves at most \(h\) Euler derivatives. With \(\delta_t=\sigma\partial_u\) and bounded rescaled derivatives this gives \(O(((1+\sigma)/M)^h)\). Thus the limit is \(e^{mu}A_m(e^{-u}y)\), its top coefficient is fixed, its subprincipal coefficient is zero, and at least one lower coefficient is nonzero.
+
+A forward contraction of order \(h\ge1\) after stripping both exterior factors and dividing by \(\sigma M^{m+l-1}\) has multiplier \((\sigma/M)^{h-1}/h!\), with derivatives \(\partial_y^h\) on the left and \((\partial_u+s_l/\sigma)^h\) on the right. This follows by commuting each Euler power through the right coefficient and its exterior factor. The zero contraction cancels exactly before division, and all \(h\ge2\) die. At \(u=0\) the surviving difference is \(lA'_m A_l-mA_m A'_l\). The two terms involving \(yA'_m A'_l\) cancel.
+
+For the scalar equation the logarithm of the magnitude of its normalized right side, up to a constant, is \(10x-14F(x)-\log\sigma\to-\infty\). Thus even the factor \(t^{10}\) dies. For \([P,V]=2Q\) the exterior shifts match exactly and the normalized right side is \(O(1/\sigma)\), since \(6+4-1=9\). These two brackets suffice. On the optional third equation \(9+4-1=12\), the shifts match those of \(P^2\); its stripped symbol divided by \(M^{12}\) is bounded by the product formula.
+
+## Nonlinear face and its rank
+
+At each root, the two logarithmic-derivative equations impose two independent ratios on three multiplicities. The normalized multiplicities are equal, and the gcd of \(6,9,4\) is one. A common root must therefore use all three degrees. All polynomials are powers of one linear factor; the missing subprincipal coefficients force that factor to be \(y\). This contradicts the occupied lower slot.
+
+An independent exact calculation distinguishes this conclusion from a full-rank linear test. Make each top monic by a constant and write \(A_4=y^4+a y^2+b\). Set \(z=y^{-2}\), \(U_m=A_m/y^m\). In the quotient by the two bracket equations, equality of the normalized logarithmic derivatives and \(U_m(0)=1\) force \(U_m=U_4^{m/4}\) in formal power series; coefficient recursion uses invertible rational integers. Thus the seven coefficients of \(A_6,A_9\) are the appropriate truncations in \(a,b\). Substituting these into the original two brackets gives the exact Gröbner basis
+
+\[
+ b^2-\tfrac12a^2 b+\tfrac1{16}a^4,\qquad
+ a^3 b-\tfrac{13}{80}a^5,\qquad a^6 .
+\]
+
+It has only the zero complex point. The leading monomials \(b^2,a^3b,a^6\) leave nine standard monomials. The Jacobian before substitution has rank seven at that point: there are two infinitesimal directions, neither giving a nonzero complex face. The proof needs precisely the complex-point assertion. Exact rank and elimination replay
+
+## Each member and the first boundary
+
+The remaining possibility on a full exterior annulus is that all slots are meromorphic at infinity. The separately established Puiseux balance requires ramification divisible by seven there, which a Laurent germ cannot have. For the initial analytic germs, both differential recoveries use denominators only in \(\mathbb C^\times t^{\mathbb Z}\). On every centered disk they transfer holomorphy off zero in both directions and the original Taylor expansions fill zero. Hence the two minimum radii agree. Entireness of either would give a triple holomorphic on a full exterior annulus, so their common radius is finite. At any point of its boundary the same recoveries transfer a holomorphic extension of one entire coefficient tuple to the other. Each tuple therefore has the same nonempty set of singular boundary points. Fivefold rotation gives at least five. This does not assert finite radius for every individual coefficient. Reciprocal recovery · Certified lower bounds
+
+The finite-sheet variant uses \(\rho=(t-t_*)^{-1/e}\) at finite \(t_*\ne0\), so the signed derivative scale is \(-\sigma/e\) and the local top coefficients tend to nonzero constants. After stripping \(x^{-m}\), the first two right sides carry \(x^{15}\) and \(x\), respectively, where \(x=t-t_*\). The same contradiction excludes essential behavior on the full punctured cover. The integral Puiseux test then descends its coefficients. At infinity with \(t=\rho^e\), \(t^{10}\) becomes \(\rho^{10e}\), still negligible for fixed \(e\). These arguments leave open whether a first boundary point has the claimed isolated finite-sheet neighborhood. If either member is single-valued meromorphic on the plane, finitely many poles would give an excluded exterior annulus, so it must have infinitely many.
+
+**Verification.** The exterior and meromorphic-infinity scripts reproduced all six and three lines of their saved receipts, respectively. The independent rank replay above uses only the two limiting brackets. The plateau, compactness and growth estimates were checked by hand. The numerical lower bounds were taken from the existing certificate. No new numerical upper bound or singularity location follows. Exterior receipt · Infinity receipt

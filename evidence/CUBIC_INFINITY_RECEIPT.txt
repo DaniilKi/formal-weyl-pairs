@@ -1,0 +1,3 @@
+Above the critical weight: coefficient elimination verified.
+Critical weight 5/7: all three commutators and square-minus-cube verified.
+For both nonzero seed scalars: a^7=-8192*lambda/27 and the t^(10/7) term is nonzero.

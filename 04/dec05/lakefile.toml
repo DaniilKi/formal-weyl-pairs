@@ -1,0 +1,13 @@
+name = "rankTwo"
+version = "0.1.0"
+defaultTargets = ["CubicEndpoints"]
+
+[[require]]
+name = "algebraicAnalysis"
+git = "https://github.com/itpplasma/algebraic-analysis.git"
+rev = "22b3946c0cfc13960cd238319acea76ae0d5f168"
+
+
+[[lean_lib]]
+name = "CubicEndpoints"
+roots = ["CubicAssembly", "CubicBasis", "CubicCoordinates", "CubicEarly", "CubicEndpoints", "CubicFalling", "CubicFormalSeed", "CubicMatrix", "CubicNewton", "CubicNormal", "CubicPolyCheck", "CubicRealization", "CubicRepair", "CubicRepairStep", "CubicRowsEven", "CubicSeedBridge", "CubicSeedCoordinates", "FormalOperatorRows", "MonomialRows", "OperatorLimit", "RepairConsecutive", "RepairConsecutiveBlock0", "RepairConsecutiveBlock1", "RepairConsecutiveBlock2", "RepairConsecutiveData", "RepairGapped", "RepairGappedBlock0", "RepairGappedBlock1", "RepairGappedBlock2", "RepairGappedData"]
