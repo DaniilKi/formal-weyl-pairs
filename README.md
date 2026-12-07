@@ -1,5 +1,7 @@
 # Formal Weyl pairs and their polynomial obstructions at orders (6,9) and (16,12)
 
+Archived on Zenodo: paper 04, [doi:10.5281/zenodo.24897336](https://doi.org/10.5281/zenodo.24897336); paper 16 with its two supplements, [doi:10.5281/zenodo.24897353](https://doi.org/10.5281/zenodo.24897353).
+
 [Analytic cubic germs](16-analytic-cubic-germs.pdf) · [Non-D-finiteness supplement](16-non-d-finite-supplement.pdf) · [Single-coefficient recovery and transcendence (second supplement)](16-single-coefficient-supplement.pdf) ([source](16-single-coefficient-supplement.md), [non-D-finite source](16-non-d-finite-supplement.md)) · [Analytic proof sources](16-analytic-cubic-germs.md) · [Formal endpoint and replay](04/dec05/README.md). These working manuscripts distinguish analytic hand proofs from the Lean-certified formal constructions.
 
 [Read the hardened revised paper (PDF)](04-formal-pairs.pdf) · [Reproduction guide](04/README.md)
