@@ -4,3 +4,4 @@ Changes relative to the research scripts (research/astra-dec05/formal, modules, 
 3. indep_table2.py and check_quartic_A4_independent.py are new (written 6 Dec 2026, independent of the research scripts).
 All other scripts are unmodified copies.
 4. 6 Dec 2026 (third pass): added check_cubic_puiseux.py (unmodified copy of the research replay for Lemma F(B)), indep_lemmaF.py (independent re-implementation, new), run_all.sh entries for both and for toy_trace_formula.py, and the folder lean/ (Lean files of the hardening pass, the final audit file of the (6,9) chain with the gate command used, and FIDELITY.md).
+5. 7 Dec 2026 (finish pass): logs/recompile_69_closure.log updated with the last nine modules of the (6,9) chain, recompiled from source on 6 December 2026 (all exit 0); their compiler receipts added in logs/recompile_69/ (paths rewritten to 04/dec05/).

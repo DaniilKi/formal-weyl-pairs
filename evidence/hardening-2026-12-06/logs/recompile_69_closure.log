@@ -34,3 +34,13 @@ RepairConsecutiveBlock0 transient read failure, retry 1
 RepairConsecutiveBlock0 transient read failure, retry 2
 RepairConsecutiveBlock0 transient read failure, retry 3
 RepairConsecutiveBlock0 rc=0 secs=755 sorry=0 errors=0
+RepairConsecutiveBlock1 rc=1 (deferred run, gate) sorry=0
+RepairConsecutiveBlock1 rc=0 (deferred run, gate) sorry=0
+RepairConsecutiveBlock2 rc=0 (deferred run, gate) sorry=0
+RepairConsecutive rc=0 (deferred run, gate) sorry=0
+RepairGappedData rc=0 (deferred run, gate) sorry=0
+RepairGappedBlock0 rc=0 (deferred run, gate) sorry=0
+RepairGappedBlock1 rc=0 (deferred run, gate) sorry=0
+RepairGappedBlock2 rc=0 (deferred run, gate) sorry=0
+RepairGapped rc=0 (deferred run, gate) sorry=0
+CubicEndpoints rc=0 (deferred run, gate) sorry=0

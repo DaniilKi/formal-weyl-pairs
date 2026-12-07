@@ -1,0 +1,3 @@
+leanrun: slot slot1, compiling 04/dec05/RepairGappedBlock2.lean
+'RepairGapped.check_2_6' depends on axioms: [propext, Classical.choice, Quot.sound]
+leanrun: exit 0
